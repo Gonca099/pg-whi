@@ -21,10 +21,42 @@
         .diet-list li { position: relative; padding-left: 35px; margin-bottom: 15px; line-height: 1.8; color: #333; }
         .diet-list li::before { content: '✓'; position: absolute; left: 0; color: #2e7d32; font-size: 1.2em; font-weight: bold; }
         .diet-list li strong { color: #6d4e3f; }
-        .conclusion-area { background-color: #f6f4ed; padding: 40px 0; margin-top: 60px; }
+        .conclusion-area { background-color: #f6f4ed; padding: 40px 0; margin-top: 60px; text-align: center; }
         .conclusion-container { max-width: 800px; margin: 0 auto; padding: 0 40px; }
         .conclusion-container h3 { margin-top: 0; }
-        .conclusion-container p { line-height: 1.8; color: #333; }
+        .conclusion-container p { line-height: 1.8; color: #333; margin-bottom: 30px; }
+
+        /* Estilo do Botão de Compra */
+        .btn-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 0 40px 0;
+        }
+        .btn {
+            background-color: #28a745;
+            color: white;
+            padding: 18px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            animation: pulse 1.5s infinite;
+            transition: transform 0.2s;
+            display: inline-block;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+            color: white;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(40,167,69, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(40,167,69, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(40,167,69, 0); }
+        }
     </style>
 </head>
 <body>
@@ -39,46 +71,45 @@
         </div>
 
         <div class="intro-text">
-            <p>A gelatina é um alimento leve e acessível que está presente na dieta de muitas pessoas, mas você sabia que ela oferece benefícios para a saúde além de ser uma sobremesa saborosa? Rica em colágeno, um dos principais componentes estruturais do organismo, a gelatina pode contribuir para a saúde da pele, das articulações e até do sistema digestivo. Neste artigo, exploraremos os principais benefícios da gelatina e por que ela pode ser uma boa adição ao seu cardápio.</p>
+            <p>A gelatina é um alimento leve e acessível que está presente na dieta de muitas pessoas, mas você sabia que ela oferece benefícios para a saúde além de ser uma sobremesa saborosa? Rica em colágeno, um dos principais componentes estruturais do organismo, a gelatina pode contribuir para a saúde da pele, das articulações e até do sistema digestivo.</p>
         </div>
 
         <div class="benefit-section">
             <h3>1. Fonte de Colágeno para a Pele</h3>
-            <p>A gelatina é rica em colágeno, uma proteína essencial para a elasticidade e firmeza da pele. Consumir gelatina regularmente ajuda a complementar os níveis de colágeno no organismo, o que pode retardar o surgimento de rugas e melhorar a hidratação da pele.</p>
-            <p class="benefit-highlight"><strong>Benefício:</strong> O colágeno presente na gelatina auxilia na prevenção do envelhecimento precoce e contribui para uma pele mais saudável e com aparência jovem.</p>
+            <p>A gelatina é rica em colágeno, uma proteína essencial para a elasticidade e firmeza da pele. Consumir gelatina regularmente ajuda a complementar os níveis de colágeno no organismo.</p>
+            <p class="benefit-highlight"><strong>Benefício:</strong> Auxilia na prevenção do envelhecimento precoce e contribui para uma pele mais saudável.</p>
         </div>
 
         <div class="benefit-section">
             <h3>2. Fortalece as Articulações e Ossos</h3>
-            <p>Além de beneficiar a pele, o colágeno é fundamental para as articulações e os ossos. Ele auxilia na manutenção da cartilagem, estrutura que protege as articulações e absorve o impacto dos movimentos. Pessoas que consomem gelatina regularmente relatam uma melhora nas dores articulares e na flexibilidade.</p>
-            <p class="benefit-highlight"><strong>Benefício:</strong> A gelatina pode ser uma aliada para quem sofre de artrite ou deseja prevenir problemas articulares, mantendo o corpo em movimento com menos desconforto.</p>
+            <p>O colágeno é fundamental para a manutenção da cartilagem que protege as articulações e absorve o impacto dos movimentos.</p>
+            <p class="benefit-highlight"><strong>Benefício:</strong> Ajuda a manter o corpo em movimento com menos desconforto e mais flexibilidade.</p>
         </div>
 
         <div class="benefit-section">
             <h3>3. Auxilia na Digestão</h3>
-            <p>A gelatina contém aminoácidos como a glicina, que ajudam a fortalecer a mucosa do estômago e a melhorar a digestão. Além disso, seu efeito calmante sobre o sistema digestivo torna o alimento útil para pessoas com problemas como refluxo ou gastrite.</p>
-            <p class="benefit-highlight"><strong>Benefício:</strong> A gelatina auxilia no processo digestivo e contribui para a saúde do trato gastrointestinal.</p>
+            <p>Contém aminoácidos que ajudam a fortalecer a mucosa do estômago e a melhorar o processo digestivo de forma natural.</p>
+            <p class="benefit-highlight"><strong>Benefício:</strong> Contribui para a saúde do trato gastrointestinal e sensação de leveza.</p>
         </div>
 
         <div class="benefit-section">
-            <h3>4. Contribui para a Saciedade e o Controle de Peso</h3>
-            <p>Por ser um alimento de baixo valor calórico e rico em proteínas, a gelatina é uma boa opção para incluir em dietas de controle de peso. Seu consumo aumenta a sensação de saciedade, o que ajuda a evitar excessos alimentares ao longo do dia.</p>
-            <p class="benefit-highlight"><strong>Benefício:</strong> Incorporar a gelatina na alimentação pode ser útil para quem busca emagrecer de forma saudável, controlando o apetite e evitando calorias em excesso.</p>
+            <h3>4. Contribui para o Controle de Peso</h3>
+            <p>Por ser de baixo valor calórico e rica em proteínas, aumenta a sensação de saciedade, ajudando a evitar excessos alimentares.</p>
+            <p class="benefit-highlight"><strong>Benefício:</strong> Ótima aliada para quem busca uma alimentação equilibrada sem abrir mão do sabor.</p>
         </div>
 
         <div class="benefit-section">
-            <h3>5. Auxilia no Crescimento e Fortalecimento das Unhas e Cabelos</h3>
-            <p>Os aminoácidos da gelatina, como a prolina e a glicina, são essenciais para o fortalecimento das unhas e o crescimento saudável dos cabelos. Eles estimulam a formação de queratina, proteína que compõe esses tecidos.</p>
-            <p class="benefit-highlight"><strong>Benefício:</strong> Consumir gelatina regularmente pode ajudar a melhorar a saúde das unhas e estimular o crescimento dos cabelos, tornando-os mais fortes e menos quebradiços.</p>
+            <h3>5. Fortalecimento de Unhas e Cabelos</h3>
+            <p>Estimula a formação de queratina, proteína essencial para que unhas e cabelos cresçam fortes e saudáveis.</p>
+            <p class="benefit-highlight"><strong>Benefício:</strong> Melhora a resistência e reduz a quebra, deixando unhas e cabelos mais bonitos.</p>
         </div>
 
         <div class="diet-list">
-            <h3>Como Incluir a Gelatina na Dieta de Forma Saudável?</h3>
-            <p>Embora a gelatina ofereça benefícios, é importante escolher as opções mais naturais, evitando aquelas com muito açúcar e corantes artificiais. Aqui estão algumas dicas para consumir gelatina de forma saudável:</p>
+            <h3>Como Incluir na Dieta?</h3>
             <ul>
-                <li><strong>Opte pela gelatina incolor e sem sabor:</strong> Ela é livre de açúcares e pode ser combinada com frutas ou sucos naturais para uma sobremesa nutritiva.</li>
-                <li><strong>Inclua a gelatina em smoothies ou iogurtes:</strong> A gelatina pode ser misturada a essas bebidas para aumentar o teor de proteínas e colágeno.</li>
-                <li><strong>Experimente gelatina com frutas:</strong> Combine gelatina com frutas frescas para uma sobremesa rica em vitaminas e antioxidantes.</li>
+                <li><strong>Opte pela versão incolor:</strong> Livre de açúcares, pode ser batida com frutas naturais.</li>
+                <li><strong>Misture em Smoothies:</strong> Aumenta o teor proteico do seu lanche da tarde.</li>
+                <li><strong>Sobremesas com Frutas:</strong> Combine com frutas frescas para potencializar as vitaminas.</li>
             </ul>
         </div>
     </main>
@@ -86,7 +117,13 @@
     <div class="conclusion-area">
         <div class="conclusion-container">
             <h3>Conclusão</h3>
-            <p>A gelatina vai além de uma simples sobremesa e é um alimento versátil que pode trazer inúmeros benefícios para a saúde. Com propriedades que ajudam na pele, nas articulações e na digestão, ela pode ser uma ótima aliada no seu dia a dia.</p>
+            <p>A gelatina é um alimento versátil que traz inúmeros benefícios para a pele, articulações e digestão. É uma excelente aliada para o seu bem-estar diário.</p>
+            
+            <div class="btn-container">
+                <a href="SEU_LINK_AQUI" class="btn">
+                    Acceder ahora con precio especial
+                </a>
+            </div>
         </div>
     </div>
 
